@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Перевірка швидкості сайту безкоштовно: телефон і комп'ютер | Speedtest</title>
+  <meta name="description" content="Безкоштовний сервіс: оцінка швидкості сайту від 0 до 100 для телефона й комп'ютера, час завантаження і список того, що гальмує. Дані Google PageSpeed Insights, без реєстрації.">
+  <link rel="canonical" href="https://dev-geniy.github.io/speedtest/landing/">
+  <meta name="author" content="Chernov Agency">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Speedtest: наскільки швидко відкривається ваш сайт">
+  <meta property="og:description" content="Оцінка для телефона й комп'ютера, час завантаження і що виправити. Безкоштовно, без реєстрації.">
+  <meta property="og:url" content="https://dev-geniy.github.io/speedtest/landing/">
+  <meta property="og:image" content="https://dev-geniy.github.io/speedtest/icons/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../icons/icon-192.png">
+  <link rel="author" href="https://chernov.men/">
+  <style>
+    :root{--ink:#2340C8;--signal:#F2C12E;--mist:#F1F3F8;--text:#141C18;--slate:#5C6660;--line:#D9DED9;--ok:#1F9D57;--mid:#D98E04;--bad:#C62828}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}
+    body{margin:0;font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--text);background:#fff}
+    .wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+    h1,h2,h3{margin:0 0 12px;letter-spacing:-.035em;line-height:1.1}h1{font-size:clamp(38px,6.2vw,70px)}h2{font-size:clamp(28px,4vw,44px)}h3{font-size:20px;letter-spacing:-.02em}
+    h1 em{font-style:normal;color:var(--ink)}
+    a{color:var(--ink)}p{margin:0 0 12px}
+    .top{display:flex;align-items:center;gap:20px;padding-top:18px;flex-wrap:wrap}.top nav{margin-left:auto;display:flex;gap:18px;font-size:15px;flex-wrap:wrap}
+    .brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px;color:var(--text);text-decoration:none}.brand img{border-radius:9px}
+    .hero{padding:64px 0 76px;display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
+    .hero p{font-size:20px;color:var(--slate);max-width:56ch;margin:20px 0 28px}
+    .btn{display:inline-flex;padding:15px 24px;border-radius:12px;font-weight:700;text-decoration:none;border:1.5px solid var(--line);color:var(--text);margin:5px 10px 5px 0;background:#fff;cursor:pointer;font-size:16px}
+    .btn.main{background:var(--ink);border-color:var(--ink);color:#fff;box-shadow:0 10px 30px rgba(35,64,200,.32)}
+    .demo{background:#fff;border:1px solid var(--line);border-radius:22px;padding:22px;box-shadow:0 30px 60px -30px rgba(20,28,24,.25)}
+    .demo .bar{display:flex;gap:8px;align-items:center;font-size:14px;color:var(--slate);background:var(--mist);border-radius:999px;padding:9px 14px;margin-bottom:16px}
+    .demo .two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    .demo .d{border:1px solid var(--line);border-radius:16px;padding:14px;text-align:center}
+    .demo .d small{display:block;color:var(--slate);font-size:13px;margin-bottom:8px}
+    .ring{width:84px;height:84px;margin:0 auto;position:relative;display:grid;place-items:center;font-weight:800;font-size:26px}
+    .ring svg{position:absolute;inset:0;transform:rotate(-90deg)}
+    .demo ul{list-style:none;margin:14px 0 0;padding:12px 14px;border-radius:14px;background:#E2E7FB;font-size:14px}
+    .demo li{padding:3px 0}.demo li::before{content:"→ ";color:var(--ink);font-weight:700}
+    section{padding:70px 0}.mist{background:var(--mist)}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px;margin-top:30px;padding:0;list-style:none}
+    .card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:24px}.card p{color:var(--slate);font-size:16px;margin:0}
+    .card .n{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--ink);color:#fff;font-weight:800;margin-bottom:12px}
+    .scale{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:26px}
+    .scale div{border-radius:16px;padding:18px;color:#fff}.scale b{display:block;font-size:28px;letter-spacing:-.03em}
+    .why{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px}
+    .why div{border-left:4px solid var(--signal);padding:4px 0 4px 18px}.why b{display:block;font-size:34px;letter-spacing:-.04em;line-height:1.1}.why p{color:var(--slate);margin:6px 0 0;font-size:16px}
+    details{border-bottom:1px solid var(--line);padding:14px 0}summary{cursor:pointer;font-weight:700}details p{color:var(--slate);margin:10px 0 0}
+    .agency{display:grid;grid-template-columns:1fr auto;gap:20px 30px;align-items:center;background:var(--text);color:#fff;border-radius:24px;padding:34px}
+    .agency p{color:#C9D0CC;margin:0}.agency .btn{background:var(--signal);border-color:var(--signal);color:#2B2200;margin:0}
+    code{overflow-wrap:anywhere;font-size:15px;background:#fff;border:1px solid var(--line);border-radius:8px;padding:4px 8px}
+    footer{border-top:1px solid var(--line);padding:28px 0;font-size:15px}footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
+    .dev{display:inline-flex;gap:8px;align-items:center;color:var(--text);text-decoration:none}.dev img{border-radius:50%}
+    @media (max-width:820px){.hero{grid-template-columns:1fr;padding:40px 0 56px}.why,.scale{grid-template-columns:1fr}.agency{grid-template-columns:1fr}.agency .btn{justify-self:start}}
+  </style>
+</head>
+<body>
+<div class="wrap top">
+  <a class="brand" href="./"><img src="../icons/icon-192.png" alt="" width="34" height="34">Speedtest</a>
+  <nav><a href="#how">Як працює</a><a href="#why">Навіщо</a><a href="#faq">Питання</a><a href="#donate">Підтримати</a><a href="../">Відкрити сервіс</a></nav>
+</div>
+<main>
+<div class="wrap hero">
+  <div>
+    <h1>Наскільки швидко відкривається <em>ваш сайт</em></h1>
+    <p>Вставте адресу й за хвилину отримайте оцінку для телефона й комп'ютера, час завантаження та список того, що гальмує. Дані Google, без реєстрації й без оплати.</p>
+    <a class="btn main" href="../">Перевірити сайт</a><a class="btn" href="#how">Як це працює</a>
+  </div>
+  <div class="demo" aria-label="Приклад результату">
+    <div class="bar">🔗 ваш-сайт.com</div>
+    <div class="two">
+      <div class="d"><small>📱 Телефон</small><div class="ring"><svg viewBox="0 0 84 84"><circle cx="42" cy="42" r="36" fill="none" stroke="#E9ECE7" stroke-width="8"/><circle cx="42" cy="42" r="36" fill="none" stroke="#D98E04" stroke-width="8" stroke-linecap="round" stroke-dasharray="226" stroke-dashoffset="45"/></svg><span style="color:var(--mid)">80</span></div></div>
+      <div class="d"><small>💻 Комп'ютер</small><div class="ring"><svg viewBox="0 0 84 84"><circle cx="42" cy="42" r="36" fill="none" stroke="#E9ECE7" stroke-width="8"/><circle cx="42" cy="42" r="36" fill="none" stroke="#1F9D57" stroke-width="8" stroke-linecap="round" stroke-dasharray="226" stroke-dashoffset="9"/></svg><span style="color:var(--ok)">96</span></div></div>
+    </div>
+    <ul><li>Стиснути великі картинки</li><li>Прибрати невикористаний JavaScript</li><li>Завантажувати шрифти швидше</li></ul>
+  </div>
+</div>
+
+<section class="mist" id="how"><div class="wrap">
+  <h2>Три кроки</h2>
+  <ol class="grid">
+    <li class="card"><div class="n">1</div><h3>Вставте адресу</h3><p>Будь-яка сторінка: головна, товар, стаття. Свій сайт або конкурента.</p></li>
+    <li class="card"><div class="n">2</div><h3>Зачекайте хвилину</h3><p>Google відкриває сторінку у справжньому браузері як телефон і як комп'ютер.</p></li>
+    <li class="card"><div class="n">3</div><h3>Виправте головне</h3><p>Бачите оцінку, ключові часи й до п'яти порад, що дадуть найбільший виграш.</p></li>
+  </ol>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Що показує сервіс</h2>
+  <div class="grid">
+    <div class="card"><h3>Оцінка 0–100</h3><p>Окремо для телефона й комп'ютера, тим самим движком, що використовує Google.</p></div>
+    <div class="card"><h3>Чотири ключові часи</h3><p>Перший екран, головна картинка, затримка реакції на дотик і стрибки сторінки.</p></div>
+    <div class="card"><h3>Що гальмує</h3><p>Список проблем українською, відсортований за тим, скільки секунд можна виграти.</p></div>
+    <div class="card"><h3>Вага сторінки</h3><p>Скільки мегабайт має завантажити відвідувач. Важливо для мобільного інтернету.</p></div>
+    <div class="card"><h3>Посилання на результат</h3><p>Одна кнопка копіює посилання, яке можна надіслати розробнику чи підряднику.</p></div>
+    <div class="card"><h3>Останні перевірки</h3><p>П'ять останніх сайтів зберігаються лише у вашому браузері. Повторити перевірку можна одним дотиком.</p></div>
+  </div>
+  <div class="scale" aria-label="Шкала оцінок">
+    <div style="background:var(--ok)"><b>90–100</b>Добре: сайт швидкий</div>
+    <div style="background:var(--mid)"><b>50–89</b>Є що покращити</div>
+    <div style="background:var(--bad)"><b>0–49</b>Сайт помітно гальмує</div>
+  </div>
+</div></section>
+
+<section class="mist" id="why"><div class="wrap">
+  <h2>Чому швидкість важлива</h2>
+  <div class="why">
+    <div><b>Пошук</b><p>Google враховує швидкість мобільної версії, коли вирішує, кого показати вище.</p></div>
+    <div><b>Заявки</b><p>Кожна зайва секунда очікування — це люди, які закрили вкладку, не дочекавшись форми.</p></div>
+    <div><b>Реклама</b><p>Повільна сторінка «з'їдає» бюджет: ви платите за клік, а людина бачить білий екран.</p></div>
+  </div>
+</div></section>
+
+<section id="faq"><div class="wrap">
+  <h2>Питання</h2>
+  <details><summary>Це справді безкоштовно?</summary><p>Так. Перевірку виконує Google PageSpeed Insights, а наш сервіс показує результат зрозуміло й українською.</p></details>
+  <details><summary>Чим це відрізняється від самого PageSpeed Insights?</summary><p>Ті самі дані, але одразу для телефона й комп'ютера на одному екрані, з поясненнями, найважливішими порадами й посиланням на результат.</p></details>
+  <details><summary>Чи зберігаєте ви адреси, які я перевіряю?</summary><p>Ні. Запит іде з вашого браузера напряму до Google. Історія перевірок лежить лише у вашому браузері.</p></details>
+  <details><summary>Чому результат трохи змінюється?</summary><p>Навантаження на сервер і мережу в різні моменти різне. Різниця в кілька балів нормальна, дивіться на тенденцію.</p></details>
+  <details><summary>Оцінка низька. Що робити?</summary><p>Почніть з першої поради в списку: зазвичай це картинки або зайві скрипти. Якщо потрібна допомога, студія Chernov Agency прискорить сайт і перевірить результат цим самим тестом.</p></details>
+</div></section>
+
+<section class="mist"><div class="wrap">
+  <div class="agency">
+    <div><h2 style="color:#fff">Потрібен швидкий сайт?</h2><p>Chernov Agency робить легкі сайти, лендінги та інтернет-магазини й прискорює вже наявні. Перша консультація безкоштовна.</p></div>
+    <a class="btn" href="https://chernov.men/#lead" target="_blank" rel="noopener">Обговорити проєкт</a>
+  </div>
+</div></section>
+
+<section id="donate"><div class="wrap">
+  <h2>Підтримати проєкт</h2>
+  <p>За бажанням: USDT, мережа TRC-20 (TRON).</p>
+  <p><code id="wallet">TUzZTShJoWE889oA6sT5RRqRuY1efsvsFH</code></p>
+  <button class="btn" id="copy" type="button">Скопіювати адресу</button>
+</div></section>
+</main>
+<footer><div class="wrap">
+  <span>Speedtest — безкоштовна перевірка швидкості сайту · <a href="https://chernov.men/tools.html" target="_blank" rel="noopener">Інші сервіси</a></span>
+  <a class="dev" href="https://chernov.men/" target="_blank" rel="noopener author"><span>Розробник</span><img src="../icons/chernov.png" alt="" width="28" height="28"><b>Chernov Agency</b></a>
+</div></footer>
+<script>
+  document.getElementById('copy').onclick = function () {
+    var b = this, code = document.getElementById('wallet');
+    navigator.clipboard.writeText(code.textContent).then(function () { b.textContent = 'Скопійовано'; }, function () { getSelection().selectAllChildren(code); });
+  };
+</script>
+</body>
+</html>
